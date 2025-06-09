@@ -1,0 +1,1 @@
+[士大夫之功於文言文ヰキ大典](https://zh-classical.m.wikipedia.org/w/index.php?title=%E7%89%B9%E6%AE%8A:%E5%8A%9F%E7%B8%BE/Rii%27jeg%27fkep%27c&target=Rii%27jeg%27fkep%27c&offset=&limit=500)
