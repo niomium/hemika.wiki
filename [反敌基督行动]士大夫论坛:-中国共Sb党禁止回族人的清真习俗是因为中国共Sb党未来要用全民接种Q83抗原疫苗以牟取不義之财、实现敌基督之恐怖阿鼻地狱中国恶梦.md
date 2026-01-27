@@ -1,3 +1,7 @@
+>生, 亦我所欲也; 義, 亦我所欲也. 二者不可得兼, 捨生而取義者也.
+> 
+>寧死不为奴苟且偷生!
+
 
 ![𛄡ースーㇲ](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e021ca1e-34f2-4cb5-a733-086d5ee238bc/dka8ae3-195b8498-2eae-4190-9362-d15a6693caa8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lMDIxY2ExZS0zNGYyLTRjYjUtYTczMy0wODZkNWVlMjM4YmMvZGthOGFlMy0xOTViODQ5OC0yZWFlLTQxOTAtOTM2Mi1kMTVhNjY5M2NhYTgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.NqwQexnzAU9OghfTzFIQ4-WZJD7K_Bm45bvFpmOHJcA&_refluxos=a10)
 
